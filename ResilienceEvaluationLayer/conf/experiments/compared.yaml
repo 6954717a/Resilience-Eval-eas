@@ -1,0 +1,5 @@
+# @package _global_
+# Select a method with `compared=saycan` (or another compared profile).
+defaults:
+  - /compared: copal
+  - _self_

@@ -1,0 +1,30 @@
+# @package _global_
+# Shared baseline runtime configuration.
+# Enable additional learning or recovery modules explicitly for combination studies.
+
+defaults:
+- qwen3_centralized_zero_shot_react_summary_vllm
+- _self_
+fail_on_episode_error: true
+evaluation:
+  adca:
+    enabled: false
+  critic:
+    enabled: false
+  context_evolve:
+    enabled: false
+  planner:
+    plan_config:
+      use_copal: false
+      use_cycle_vla: false
+      use_task_decomposition: false
+      rebound:
+        enabled: false
+      inner_monologue:
+        enabled: false
+      saycan:
+        enabled: false
+      clare:
+        enabled: false
+      smart_llm:
+        enabled: false

@@ -1,0 +1,18 @@
+# @package _global_
+
+defaults:
+- reproduction_base
+- _self_
+evaluation:
+  planner:
+    plan_config:
+      use_copal: true
+      copal:
+        max_error_chars: 150
+        include_recovery_hints: true
+        max_history_steps: 10
+        context_history_steps: 3
+        failure_window: 5
+        max_context_chars: 300
+        use_compact_format: false
+        include_history_in_context: true

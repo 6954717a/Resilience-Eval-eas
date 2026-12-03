@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - /baselines/copal_config
+  - _self_
+
+comparison:
+  method: copal
+  lifecycle: episodes

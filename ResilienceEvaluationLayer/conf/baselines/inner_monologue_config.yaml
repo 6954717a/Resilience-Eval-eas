@@ -1,0 +1,30 @@
+# @package _global_
+
+defaults:
+- reproduction_base
+- _self_
+evaluation:
+  planner:
+    plan_config:
+      inner_monologue:
+        enabled: true
+        feedback_sources:
+        - success_detection
+        - scene_description
+        - self_state
+        # Optional explicit generate_feedback inputs; the shared lifecycle uses observed execution state.
+        use_critic_feedback: false
+        use_rebound_feedback: false
+        success_detector:
+          check_state_changes: false
+          verbose_feedback: true
+        scene_describer:
+          max_length: 200
+          include_rooms: true
+          include_furniture: true
+          focus_on_changes: false
+        self_state_reporter:
+          include_position: true
+          include_rotation: false
+          include_holdings: true
+          position_precision: 1

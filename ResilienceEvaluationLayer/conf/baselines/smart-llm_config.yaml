@@ -1,0 +1,10 @@
+# @package _global_
+
+defaults:
+- reproduction_base
+- _self_
+evaluation:
+  planner:
+    plan_config:
+      smart_llm:
+        enabled: true

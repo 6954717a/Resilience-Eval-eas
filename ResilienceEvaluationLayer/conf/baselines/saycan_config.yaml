@@ -1,0 +1,21 @@
+# @package _global_
+
+defaults:
+- reproduction_base
+- _self_
+evaluation:
+  planner:
+    plan_config:
+      saycan:
+        enabled: true
+        num_candidates: 5
+        candidate_actions: null
+        stability_threshold: 0.0
+        fallback_action: Wait
+        affordance:
+          max_nav_distance: 20.0
+          pick_distance_thresh: 2.0
+          visibility_check_enabled: true
+        analyzer:
+          enabled: true
+          track_variance: true

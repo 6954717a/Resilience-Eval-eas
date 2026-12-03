@@ -1,0 +1,22 @@
+# @package _global_
+
+defaults:
+- reproduction_base
+- _self_
+evaluation:
+  planner:
+    plan_config:
+      use_cycle_vla: true
+      cyclevla:
+        observation_mode: semantic_state
+        progress_threshold: 0.9
+        max_subtasks: 10
+        max_subtask_planning_steps: 8
+        max_retries_per_subtask: 3
+        verification_attempts: 2
+        use_images: false
+        mbr_num_samples: 8
+        mbr_temperature: 0.7
+        mbr_seed: 0
+        mbr_selector: density_medoid
+        distance_metric: structured_action

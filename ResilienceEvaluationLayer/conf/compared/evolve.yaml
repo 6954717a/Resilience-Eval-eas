@@ -1,0 +1,12 @@
+# @package _global_
+defaults:
+  - /baselines/reproduction_base
+  - _self_
+
+comparison:
+  method: evolve
+  lifecycle: context_epochs
+
+evaluation:
+  context_evolve:
+    enabled: true

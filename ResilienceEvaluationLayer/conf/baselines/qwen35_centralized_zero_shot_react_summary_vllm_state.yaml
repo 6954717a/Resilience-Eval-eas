@@ -1,0 +1,11 @@
+# @package _global_
+
+defaults:
+  - qwen35_centralized_zero_shot_react_summary_vllm_with_rebound
+  - /evaluation_profiles: state_critic
+  - _self_
+
+evaluation:
+  critic:
+    analysis_focus_export_enabled: true
+    analysis_focus_dir: "./analyze"

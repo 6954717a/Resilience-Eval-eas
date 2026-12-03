@@ -1,0 +1,7 @@
+target,method,source,formal_ge,selection_note,c_rec,windows,beta_step,beta,completion
+Rebound,reflexion,Data_Exper\ExpQ3\2026-05-01_09-01-41-val_mini.json\results\expq3\rebound_optimization\raw_rollouts.csv,--,Rebound Pairs,59.10717854,3.13,0.288125203,0.683389518,0.886666667
+Rebound,optimized,Data_Exper\ExpQ3\2026-05-01_09-01-41-val_mini.json\results\expq3\rebound_optimization\raw_rollouts.csv,--,Rebound Pairs,33.73285991,2.38,0.207949952,0.687013105,0.818783333
+Stability,copal,Data_Exper\ExpQ3\2026-05-01_09-01-41-val_mini.json\results\expq3\stability_optimization\raw_rollouts.csv,--,Beta Pairs,51.00988602,2.628571429,0.318491503,0.678816176,0.902714286
+Stability,optimized,Data_Exper\ExpQ3\2026-05-01_09-01-41-val_mini.json\results\expq3\stability_optimization\raw_rollouts.csv,--,Beta Pairs,43.01294661,2.995714286,0.255218923,0.677260362,0.749571429
+GE,smart-llm,Data_Exper\Exp0430\exp3\2026-05-01_01-11-05-val_mini.json\results\expq3\ge_optimization\raw_rollouts.csv,Incomplete,GE rollouts; formal optimized-vs-baseline margin,36.69619868,1.333333333,1.45938087,0.691689427,0.833333333
+GE,optimized,Data_Exper\Exp0430\exp3\2026-05-01_01-11-05-val_mini.json\results\expq3\ge_optimization\raw_rollouts.csv,Complete,GE rollouts; formal optimized-vs-baseline margin,99.59368111,2.25,0.721520745,0.637122418,0.916666667

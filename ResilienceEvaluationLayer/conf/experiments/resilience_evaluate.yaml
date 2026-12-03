@@ -1,0 +1,14 @@
+# @package _global_
+defaults:
+  - _resilience
+  - _self_
+
+evaluation:
+  critic:
+    require_component_checkpoints: true
+    state_encoder_checkpoint: ${oc.env:ERE_ENCODER_CHECKPOINT}
+    value_checkpoint: ${oc.env:ERE_VALUE_CHECKPOINT}
+resilience:
+  workflow: evaluate
+  stage_baseline:
+    snapshot_path: ${oc.env:ERE_BASELINE_SNAPSHOT}

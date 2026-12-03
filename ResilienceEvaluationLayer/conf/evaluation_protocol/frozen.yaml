@@ -1,0 +1,31 @@
+# @package _global_
+# Measurement assets remain fixed across calibration and every evaluation round.
+evaluation:
+  critic:
+    enabled: true
+    phase: evaluation
+    inference_mode: deterministic
+    freeze_state_encoder: true
+    update_value_network: false
+    save_checkpoints: false
+    state_encoder:
+      text_encoder:
+        fallback: error
+  metrics:
+    rebound:
+      enabled: true
+    stability:
+      enabled: true
+resilience:
+  require_valid_assets: true
+  stage_baseline:
+    alignment_scope: frozen_critic
+    config_identity: frozen_reference_v1
+    evidence_store_enabled: true
+    episode_aggregate:
+      enabled: false
+      fallback_when_hash_missing: false
+    support:
+      min_independent_trajectories: 3
+      min_transitions: 30
+      require_successful_clean: true

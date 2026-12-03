@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - /baselines/smart-llm_config
+  - _self_
+
+comparison:
+  method: smart_llm
+  lifecycle: episodes

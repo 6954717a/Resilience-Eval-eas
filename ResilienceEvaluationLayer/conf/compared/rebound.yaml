@@ -1,0 +1,14 @@
+# @package _global_
+defaults:
+  - /baselines/reproduction_base
+  - _self_
+
+comparison:
+  method: rebound
+  lifecycle: episodes
+
+evaluation:
+  planner:
+    plan_config:
+      rebound:
+        enabled: true

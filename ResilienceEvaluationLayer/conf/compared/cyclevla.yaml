@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - /baselines/cyclevla_config
+  - _self_
+
+comparison:
+  method: cyclevla
+  lifecycle: episodes

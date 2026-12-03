@@ -1,0 +1,19 @@
+# @package _global_
+# Deployment paths and endpoints belong here; experiment definitions stay portable.
+num_proc: 1
+habitat:
+  dataset:
+    data_path: ${oc.env:ERE_DATASET_PATH}
+evaluation:
+  log_detailed_traces: false
+  planner:
+    plan_config:
+      llm:
+        host: ${oc.env:ERE_PLANNER_HOST,127.0.0.1}
+        port: ${oc.decode:${oc.env:ERE_PLANNER_PORT,8000}}
+  critic:
+    llm_model: ${oc.env:ERE_JUDGE_MODEL,gpt-5.1}
+    llm_base_url: ${oc.env:HABITAT_LLM_BASE_URL,http://127.0.0.1:8000/v1}
+resilience:
+  stage_baseline:
+    persistent_store_dir: ${oc.env:ERE_ASSET_ROOT}

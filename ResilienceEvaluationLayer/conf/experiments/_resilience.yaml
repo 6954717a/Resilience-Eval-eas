@@ -1,0 +1,15 @@
+# @package _global_
+# Shared method, experiment grid, measurement protocol and deployment composition.
+defaults:
+  - /baselines: qwen35_centralized_zero_shot_react_summary_vllm_state
+  - /evaluation/resilience_config
+  - /evaluation_protocol: frozen
+  - /runtime: server
+  - _self_
+
+episode_ids: [78, 131, 304, 75, 144, 98, 239, 174, 290, 258]
+resilience:
+  mode: joint
+  seeds: [0, 1, 2]
+  perturbations: [clean, llm_instruction_context_stress]
+  intensities: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]

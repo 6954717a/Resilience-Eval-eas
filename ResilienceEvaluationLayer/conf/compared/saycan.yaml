@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - /baselines/saycan_config
+  - _self_
+
+comparison:
+  method: saycan
+  lifecycle: episodes

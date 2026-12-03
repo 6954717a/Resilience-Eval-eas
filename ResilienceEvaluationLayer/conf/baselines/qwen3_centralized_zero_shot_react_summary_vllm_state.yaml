@@ -1,0 +1,6 @@
+# @package _global_
+
+defaults:
+  - qwen3_centralized_zero_shot_react_summary_vllm_with_rebound
+  - /evaluation_profiles: state_critic
+  - _self_

@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - /baselines/reproduction_base
+  - _self_
+
+comparison:
+  method: partnr
+  lifecycle: episodes

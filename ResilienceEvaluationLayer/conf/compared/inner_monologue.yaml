@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - /baselines/inner_monologue_config
+  - _self_
+
+comparison:
+  method: inner_monologue
+  lifecycle: episodes

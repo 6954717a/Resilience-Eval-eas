@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - /baselines/clare_config
+  - _self_
+
+comparison:
+  method: clare
+  lifecycle: clare_epochs

@@ -1,0 +1,22 @@
+# @package _global_
+
+defaults:
+- reproduction_base
+- _self_
+evolve_demo:
+  epochs: 4
+evaluation:
+  planner:
+    plan_config:
+      clare:
+        enabled: true
+        output_dir: clare_adapters
+        max_adapters: 20
+        router:
+          expansion_threshold: 1.0
+          latent_dim: 8
+          error_std_floor: 0.0001
+          embedding_model: all-MiniLM-L6-v2
+        evolution:
+          min_episodes_for_training: 3
+          max_patterns_per_adapter: 10

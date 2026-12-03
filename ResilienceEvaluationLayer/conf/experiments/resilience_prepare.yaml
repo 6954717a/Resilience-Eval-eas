@@ -1,0 +1,9 @@
+# @package _global_
+defaults:
+  - _resilience
+  - _self_
+
+resilience:
+  workflow: prepare
+  stage_baseline:
+    baseline_only: true
