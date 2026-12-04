@@ -542,10 +542,10 @@ def load_rollouts_with_risk(data_dir: Path = DEFAULT_DATA_DIR) -> pd.DataFrame:
             continue
         work = df.copy()
         work["source_label"] = path.parent.name
-        try:
-            work["source_path"] = str(path.relative_to(REPO_ROOT))
-        except ValueError:
-            work["source_path"] = str(path)
+        source_parts = path.relative_to(data_dir).parts
+        if "results" in source_parts:
+            source_parts = source_parts[source_parts.index("results") + 1 :]
+        work["source_path"] = str(Path(*source_parts))
         rows.append(work)
 
     if not rows:
