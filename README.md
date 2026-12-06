@@ -35,6 +35,10 @@ Resilience Evaluation brings ideas from resilience engineering into embodied-age
   <b>Figure 1.</b> Outcome-centric evaluation hides differences in recovery, instability, and stress response that are visible in the execution process.
 </p>
 
+[✔] Resilience Mechanisms Logic
+[✔] Confs, Protocols, Runbook
+[] Stage Baseline Format Optimization
+
 ---
 
 ## Main Evaluation Line
